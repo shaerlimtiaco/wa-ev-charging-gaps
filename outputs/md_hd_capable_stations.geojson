@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "md_hd_capable_stations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"station_name":"Haselwood Chevrolet Buick GMC","city":"Bremerton","maximum_vehicle_class":"HD","facility_type":"CAR_DEALER","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.675335,47.557801]}},
+{"type":"Feature","properties":{"station_name":"Lakeside 24 Hour Fuel","city":"Cougar","maximum_vehicle_class":"MD","facility_type":"GAS_STATION","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.301754,46.051228]}},
+{"type":"Feature","properties":{"station_name":"City of Tonasket - City Hall","city":"Tonasket","maximum_vehicle_class":"MD","facility_type":"MUNI_GOV","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-119.438406,48.705586]}},
+{"type":"Feature","properties":{"station_name":"Portland - Page One Automotive","city":"Vancouver","maximum_vehicle_class":"HD","facility_type":"FLEET_GARAGE","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.51758,45.66531]}},
+{"type":"Feature","properties":{"station_name":"Seattle - Page One Automotive","city":"Seattle","maximum_vehicle_class":"HD","facility_type":"FLEET_GARAGE","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.32796,47.51799]}},
+{"type":"Feature","properties":{"station_name":"7Charge - Lacey 41884","city":"Lacey","maximum_vehicle_class":"MD","facility_type":"CONVENIENCE_STORE","dc_ports":4.0},"geometry":{"type":"Point","coordinates":[-122.83416,47.03956]}},
+{"type":"Feature","properties":{"station_name":"East Whatcom Regional Resource Center","city":"Maple Falls","maximum_vehicle_class":"MD","facility_type":"OTHER","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.14958,48.94197]}},
+{"type":"Feature","properties":{"station_name":"CircleK - Wenatchee, WA","city":"Wenatchee","maximum_vehicle_class":"MD","facility_type":"CONVENIENCE_STORE","dc_ports":4.0},"geometry":{"type":"Point","coordinates":[-120.33491,47.46825]}},
+{"type":"Feature","properties":{"station_name":"Yakima","city":"Yakima","maximum_vehicle_class":"MD","facility_type":"PARKING_LOT","dc_ports":8.0},"geometry":{"type":"Point","coordinates":[-120.5005622,46.6038307]}},
+{"type":"Feature","properties":{"station_name":"Terminal-1 Garage","city":"Vancouver","maximum_vehicle_class":"MD","facility_type":"PARKING_GARAGE","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-122.674728291444097,45.622559915288882]}},
+{"type":"Feature","properties":{"station_name":"Best Western Plus Spokane North","city":"Spokane","maximum_vehicle_class":"MD","facility_type":"HOTEL","dc_ports":0.0},"geometry":{"type":"Point","coordinates":[-117.4077,47.74527]}},
+{"type":"Feature","properties":{"station_name":"Campbell Nissan - Edmonds","city":"Edmonds","maximum_vehicle_class":"MD","facility_type":"CAR_DEALER","dc_ports":2.0},"geometry":{"type":"Point","coordinates":[-122.344310713533005,47.778345926679798]}}
+]
+}

@@ -44,6 +44,29 @@ The federal National Electric Vehicle Infrastructure (NEVI) program funds fast c
 - **State line edges:** stations just across the Oregon, Idaho and Canadian borders aren't counted, so corridor ends near borders may look worse than they are.
 - **A snapshot:** station data as of December 2026. WSDOT's NEVI funding rounds are adding stations along these corridors.
 
+## Part 2: Trucks and hydrogen
+
+![Map of medium- and heavy-duty capable charging stations and hydrogen stations on Washington's corridors](truck_hydrogen_map.png)
+
+**Washington has no public hydrogen stations and no public fast charging for heavy-duty trucks, and most station records can't tell us whether trucks can use them.**
+
+I extended the analysis above to medium- and heavy-duty trucks and hydrogen, using the same station API and corridors.
+
+- **Hydrogen:** FHWA's corridor standard calls for public retail hydrogen stations no more than 100 miles apart. Washington has none. Its only two hydrogen stations are private: one at Joint Base Lewis-McChord and one at the Ridgefield National Wildlife Refuge. Oregon and Idaho have none either, so the nearest public hydrogen is in California.
+- **Truck charging:** only 12 public stations are listed as able to serve medium- or heavy-duty vehicles. Only 4 have fast charging (Lacey, Wenatchee, Yakima and Edmonds), and all 4 are medium-duty only. None of Washington's fast chargers are at truck stops.
+- **Reporting gap:** 92% of Washington's public EV stations don't record what vehicle class they can serve, and 71% of fast-charging stations don't record what kind of site they are. That makes truck charging close to invisible in the data.
+
+| State | Public EV stations | Heavy-duty capable | Megawatt (MCS) truck plugs | Public hydrogen |
+|---|---:|---:|---:|---:|
+| Washington | 3,259 | 3 | 0 | 0 |
+| Oregon | 1,691 | 1 | 0 | 0 |
+| Idaho | 261 | 0 | 0 | 0 |
+| California | 20,722 | 27 | 2 | 42 |
+
+**What this suggests for programs:** truck charging can't be planned or tracked from data that doesn't record it. Incentive and grant programs could require recipients to report each site's vehicle class, connector types and site type, so progress on medium- and heavy-duty charging becomes measurable.
+
+Notebook: `trucks_hydrogen.ipynb`. Station data as of December 13, 2026.
+
 ## Related work
 
 - **[EV Ownership and Environmental Health Disparities](https://github.com/shaerlimtiaco/wa-ev-equity)** ([StoryMap](https://arcg.is/y8vjH2)): reuses this project's station data to show that public chargers aren't why Washington's most burdened communities own fewer EVs.
