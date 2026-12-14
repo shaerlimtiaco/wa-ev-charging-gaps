@@ -44,6 +44,16 @@ The federal National Electric Vehicle Infrastructure (NEVI) program funds fast c
 - **State line edges:** stations just across the Oregon, Idaho and Canadian borders aren't counted, so corridor ends near borders may look worse than they are.
 - **A snapshot:** station data as of December 2026. WSDOT's NEVI funding rounds are adding stations along these corridors.
 
+## Related work
+
+- **[EV Ownership and Environmental Health Disparities](https://github.com/shaerlimtiaco/wa-ev-equity)** ([StoryMap](https://arcg.is/y8vjH2)): reuses this project's station data to show that public chargers aren't why Washington's most burdened communities own fewer EVs.
+
+## What's next in this series
+
+- **Trucks and hydrogen:** add heavy-duty truck charging and hydrogen stations along freight routes.
+- **Where the next station should go:** rank the gaps by nearby substations, flood risk and highly impacted communities, using methods from my [data center site screening](https://github.com/shaerlimtiaco/data-center-site-screening).
+- **Gaps in WSDOT's terms:** state each gap's start and end as state route mileposts, using the linear referencing from my [fish passage project](https://github.com/shaerlimtiaco/fish-passage).
+
 ## Data
 
 - [Alternative Fuel Stations API](https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/) (Alternative Fuels Data Center)
