@@ -73,8 +73,7 @@ Notebook: `trucks_hydrogen.ipynb`. Station data as of December 13, 2026.
 
 ## What's next in this series
 
-- **Trucks and hydrogen:** add heavy-duty truck charging and hydrogen stations along freight routes.
-- **Where the next station should go:** rank the gaps by nearby substations, flood risk and highly impacted communities, using methods from my [data center site screening](https://github.com/shaerlimtiaco/data-center-site-screening).
+- **Where the next station should go:** rank the gaps by nearby substations, flood risk and highly impacted communities, using methods from my [data center site screening](https://github.com/shaerlimtiaco/data-center-site-screening), and state each gap as WSDOT mileposts using my [highway linear referencing project](https://github.com/shaerlimtiaco/wa-highway-lrs).
 - **Gaps in WSDOT's terms:** state each gap's start and end as state route mileposts, using the linear referencing from my [fish passage project](https://github.com/shaerlimtiaco/fish-passage).
 
 ## Data
